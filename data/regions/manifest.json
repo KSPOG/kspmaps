@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-27T15:29:50.021635Z",
+  "generatedAt": "2026-12-04T14:13:24.441711Z",
   "mapScale": 4,
   "regionSize": 64,
   "planes": [0, 1, 2, 3],
@@ -2136,7 +2136,7 @@
     {"id":11068,"baseX":2752,"baseY":3840,"planes":[0]},
     {"id":15164,"baseX":3776,"baseY":3840,"planes":[0,1,2]},
     {"id":6973,"baseX":1728,"baseY":3904,"planes":[0]},
-    {"id":11069,"baseX":2752,"baseY":3904,"planes":[0,1]},
+    {"id":11069,"baseX":2752,"baseY":3904,"planes":[0]},
     {"id":15165,"baseX":3776,"baseY":3904,"planes":[0]},
     {"id":6974,"baseX":1728,"baseY":3968,"planes":[0]},
     {"id":11070,"baseX":2752,"baseY":3968,"planes":[0,1]},
